@@ -1,0 +1,3 @@
+can.py text eol=lf
+prepare.py text eol=lf
+checkpoints/*.pt binary
